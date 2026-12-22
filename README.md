@@ -31,7 +31,9 @@
 
 | 技能 | 用途 | 链接 |
 |---|---|---|
+| create-formal-verification-skill | 当代码里最怕出错、测试又覆盖不到的地方需要比测试更强的保证时用这个技能。它会在项目里找出这类代码，选合适的验证工具（模型检查、证明助手、SMT 等）验证一个性质，并留下一个本地 verify skill，方便以后改代码时复查这个性质。它会说明验证的边界和假设，不替代测试，也不负责把整个项目都证明一遍。触发词：/create-formal-verification-skill、形式化验证、模型检查、证明不变量。 | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/create-formal-verification-skill) |
 | git-hooks-automation | 当你想在提交或推送代码前，自动拦住代码质量问题——比如代码风格检查、格式化、类型检查、提交说明不规范、密钥或大文件误提交——就用这个技能。它会帮你用 Husky + lint-staged、pre-commit 框架或 core.hooksPath，搭一套团队共用的 Git 钩子，并给出能直接执行的配置。它不负责 CI 流水线编排，也不能代替真正的测试和代码评审。触发词：git hooks、pre-commit、husky、lint-staged、commitlint、commit-msg、pre-push。 | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
+| statechart | 当你想检查一个 TLA+ 模型或 Lean 4 证明，并想直接看图时用这个技能。它用 TLC 检查 TLA+ 模型并给出最短的出错路径，或检查 Lean 4 证明，再把结果画成 Mermaid 图，比如状态图、引理图和证明树。它只做检查和画图，不负责写证明，也不修复找到的问题。触发词：/statechart、状态图、TLA+、Lean 4。 | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/statechart) |
 | wechatide-skill | 当你在做微信小程序或小游戏，需要操作微信开发者工具时用这个技能。它能创建或导入项目、编译、预览、上传、登录、操作模拟器、查看 console 和 network，以及管理云开发。它不负责编写小程序业务本身。触发词：微信开发者工具、小程序模拟器、预览上传、wechatide。 | [ipfans/miniprogram-skills](https://github.com/ipfans/miniprogram-skills/tree/main/plugins/wechatide-skill) |
 
 ## 🎨 设计
