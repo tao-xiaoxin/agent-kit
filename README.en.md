@@ -6,7 +6,8 @@
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Validate Skills](https://github.com/tao-xiaoxin/self-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/self-skills/actions/workflows/validate.yml)
-[![GitHub stars](https://img.shields.io/github/stars/tao-xiaoxin/self-skills?style=flat&logo=github&label=Stars)](https://github.com/tao-xiaoxin/self-skills/stargazers)
+[![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-339933?logo=node.js&logoColor=white)](package.json)
+[![Hosts: Codex · Claude Code](https://img.shields.io/badge/Hosts-Codex%20%C2%B7%20Claude%20Code-111827)](docs/host-compatibility.md)
 [![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/self-skills?label=Last%20commit)](https://github.com/tao-xiaoxin/self-skills/commits/main)
 
 </div>
