@@ -2,11 +2,11 @@
 
 # Agent Kit
 
-[简体中文](README.md) · [English](README.en.md)
+[简体中文](README.md) · **English**
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Validate Skills](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml)
-[![Collection: Skills · MCP](https://img.shields.io/badge/Collection-Skills%20%C2%B7%20MCP-2563eb)](#)
+[![Collection: Skills · MCP](https://img.shields.io/badge/Collection-Skills%20%C2%B7%20MCP-2563eb)](#contents)
 [![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/agent-kit?label=Last%20commit)](https://github.com/tao-xiaoxin/agent-kit/commits/main)
 
 </div>
@@ -19,14 +19,14 @@ and update across hosts such as Codex and Claude Code.
 - [Engineering](#️-engineering)
 - [Design](#-design)
 - [Content](#-content)
-- [Tools](#️-tools)
+- [Tools](#-tools)
 - [MCP](#-mcp)
 - [Adding a Collection Entry](#adding-a-collection-entry)
-- [Getting and Using](#-getting-and-using)
+- [Getting and Using](#getting-and-using)
 - [Development](#development)
 - [Repository Layout](#repository-layout)
 - [Contributing](#contributing)
-- [License](#️-license)
+- [License](#license)
 
 ## 🛠️ Engineering
 
@@ -47,7 +47,7 @@ and update across hosts such as Codex and Claude Code.
 |---|---|---|
 | agent-reach | Use this when you need to search or read public posts and the built-in search cannot get the body. It only reads Xiaohongshu, Bilibili, X, Reddit, YouTube captions, GitHub, V2EX, Xueqiu quotes, and LinkedIn or Boss job posts. It does not post, comment, like, message, log in for you, or ask for a password. Triggers: Xiaohongshu, Bilibili, Twitter, Reddit, YouTube, read this link, agent-reach. | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/SKILL.md) |
 
-## 🖱️ Tools
+## 🧰 Tools
 
 | Skill | What it does | Link |
 |---|---|---|
@@ -76,7 +76,7 @@ No entries yet.
    to the frontmatter `name`, and put detailed procedures under `references/`.
 5. Run `pnpm validate:skills` and `pnpm test`.
 
-## 📦 Getting and Using
+## Getting and Using
 
 Open the original repository from the "Link" column above and follow its
 instructions. The example below uses `oil-oil/oil-ui`:
@@ -162,7 +162,7 @@ scripts/                          Repository validation helpers
 Read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for Skill
 and MCP collection and authoring rules.
 
-## ⚖️ License
+## License
 
 This repository is licensed under the
 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (SPDX: `LicenseRef-MITNC-1.0`).

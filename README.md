@@ -2,11 +2,11 @@
 
 # Agent Kit
 
-[简体中文](README.md) · [English](README.en.md)
+**简体中文** · [English](README.en.md)
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Validate Skills](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml)
-[![Collection: Skills · MCP](https://img.shields.io/badge/Collection-Skills%20%C2%B7%20MCP-2563eb)](#)
+[![Collection: Skills · MCP](https://img.shields.io/badge/Collection-Skills%20%C2%B7%20MCP-2563eb)](#目录)
 [![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/agent-kit?label=Last%20commit)](https://github.com/tao-xiaoxin/agent-kit/commits/main)
 
 </div>
@@ -18,14 +18,14 @@
 - [工程](#️-工程)
 - [设计](#-设计)
 - [内容](#-内容)
-- [工具](#️-工具)
+- [工具](#-工具)
 - [MCP](#-mcp)
 - [添加收藏](#添加收藏)
-- [获取与使用](#-获取与使用)
+- [获取与使用](#获取与使用)
 - [开发](#开发)
 - [仓库结构](#仓库结构)
 - [贡献](#贡献)
-- [许可证](#️-许可证)
+- [许可证](#许可证)
 
 ## 🛠️ 工程
 
@@ -46,7 +46,7 @@
 |---|---|---|
 | agent-reach | 当你要搜索或读公开内容，而自带搜索拿不到正文时用这个技能。它只读地看小红书、B站、X、Reddit、YouTube 字幕、GitHub、V2EX、雪球行情，以及 LinkedIn 和 Boss 直聘的职位。它不发帖、不评论、不点赞、不私信，也不替你登录或索要密码。触发词：小红书、B站、Twitter、Reddit、YouTube、帮我看看这个链接、agent-reach。 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/SKILL.md) |
 
-## 🖱️ 工具
+## 🧰 工具
 
 | 技能 | 用途 | 链接 |
 |---|---|---|
@@ -67,7 +67,7 @@
 4. 只有明确要求在本仓库撰写原创 Skill 时，才在 `skills/<skill-name>/SKILL.md` 写正文，目录名与 frontmatter `name` 保持一致，详细流程放在同目录的 `references/` 下。
 5. 运行 `pnpm validate:skills` 和 `pnpm test`。
 
-## 📦 获取与使用
+## 获取与使用
 
 从上表「链接」列打开原仓库，按其说明获取。以下以 `oil-oil/oil-ui` 为例：
 
@@ -142,7 +142,7 @@ scripts/                          仓库校验脚本
 
 Skill 与 MCP 的收藏及编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-## ⚖️ 许可证
+## 许可证
 
 本仓库采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）。
 
