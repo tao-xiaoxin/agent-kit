@@ -1,8 +1,6 @@
-# Self Skills
-
 <div align="center">
 
-**Self Skills**
+# Self Skills
 
 [简体中文](README.md) · [English](README.en.md)
 
