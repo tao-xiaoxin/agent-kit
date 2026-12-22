@@ -25,6 +25,8 @@ across hosts such as Codex and Claude Code.
 
 - [🛠️ Engineering](#️-engineering)
 - [🎨 Design](#-design)
+- [📰 Content](#-content)
+- [🖱️ Tools](#️-tools)
 - [➕ Adding a Collection Entry](#-adding-a-collection-entry)
 - [📦 Getting and Using Skills](#-getting-and-using-skills)
 - [🧪 Development](#-development)
@@ -37,12 +39,25 @@ across hosts such as Codex and Claude Code.
 | Skill | What it does | Link |
 |---|---|---|
 | 🪝 git-hooks-automation | Use this when you want Git to stop quality problems before you commit or push: style, formatting, type checks, a bad commit message, or a secret or huge file. It sets up shared hooks with Husky and lint-staged, the pre-commit framework, or core.hooksPath, and gives you a config you can run. It does not design the CI pipeline, and it does not replace real tests or code review. Triggers: git hooks, pre-commit, husky, lint-staged, commitlint, commit-msg, pre-push. | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
+| 📱 wechatide-skill | Use this when a WeChat mini program or mini game needs WeChat DevTools. It can create or import a project, compile, preview, upload, sign in, drive the simulator, read console and network logs, and manage cloud development. It does not write the mini program's business logic. Triggers: WeChat DevTools, mini program simulator, preview upload, wechatide. | [ipfans/miniprogram-skills](https://github.com/ipfans/miniprogram-skills/tree/main/plugins/wechatide-skill) |
 
 ## 🎨 Design
 
 | Skill | What it does | Link |
 |---|---|---|
 | 🖌️ oil-ui | Use this when you want to design, improve, or review the look of a website, app, dashboard, or component. It sets a recognizable visual direction, can show three styles side by side, checks DESIGN.md for conflicts, and polishes hierarchy from real browser screenshots. It only makes design decisions. It does not change business logic or APIs, and it does not do small edits that are already specified, such as copy, counts, deleting one element, or reusing an existing style. If oil-ui-pro is installed, use that instead. Triggers: interface design, UI, UX, design review, DESIGN.md. | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
+
+## 📰 Content
+
+| Skill | What it does | Link |
+|---|---|---|
+| 🔎 agent-reach | Use this when you need to search or read public posts and the built-in search cannot get the body. It only reads Xiaohongshu, Bilibili, X, Reddit, YouTube captions, GitHub, V2EX, Xueqiu quotes, and LinkedIn or Boss job posts. It does not post, comment, like, message, log in for you, or ask for a password. Triggers: Xiaohongshu, Bilibili, Twitter, Reddit, YouTube, read this link, agent-reach. | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/SKILL.md) |
+
+## 🖱️ Tools
+
+| Skill | What it does | Link |
+|---|---|---|
+| 🖥️ cua-driver | Use this when you need to operate a real application window. It reads the interface, clicks by element, menu, or coordinate, then looks again to check the result. It does not open web pages, and it does not click before it can see the interface. Triggers: operate an app, GUI, automated click, cua-driver. | [trycua/cua](https://github.com/trycua/cua/blob/main/libs/cua-driver/rust/Skills/cua-driver/SKILL.md) |
 
 ## ➕ Adding a Collection Entry
 
