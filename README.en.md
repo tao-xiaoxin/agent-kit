@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**A personal collection of Agent Skills**
+**Self Skills**
 
 [简体中文](README.md) · [English](README.en.md)
 
@@ -17,59 +17,59 @@ A personal collection of Agent Skills. This repository collects, organizes,
 and keeps the Skills I use, so they are easy to review, pick up, and update
 across hosts such as Codex and Claude Code.
 
-> 📌 **How skills are collected:** other people's skills are only listed in the
+> **How skills are collected:** other people's skills are only listed in the
 > category tables below, with links to their original repositories. Upstream
 > `SKILL.md` files are not copied into this repository.
 
-## 📚 Contents
+## Contents
 
-- [🛠️ Engineering](#️-engineering)
-- [🎨 Design](#-design)
-- [📰 Content](#-content)
-- [🖱️ Tools](#️-tools)
-- [➕ Adding a Collection Entry](#-adding-a-collection-entry)
-- [📦 Getting and Using Skills](#-getting-and-using-skills)
-- [🧪 Development](#-development)
-- [🗂️ Repository Layout](#️-repository-layout)
-- [🤝 Contributing](#-contributing)
-- [⚖️ License](#️-license)
+- [Engineering](#️-engineering)
+- [Design](#-design)
+- [Content](#-content)
+- [Tools](#️-tools)
+- [Adding a Collection Entry](#adding-a-collection-entry)
+- [Getting and Using Skills](#-getting-and-using-skills)
+- [Development](#development)
+- [Repository Layout](#repository-layout)
+- [Contributing](#contributing)
+- [License](#️-license)
 
 ## 🛠️ Engineering
 
 | Skill | What it does | Link |
 |---|---|---|
-| 🪝 git-hooks-automation | Use this when you want Git to stop quality problems before you commit or push: style, formatting, type checks, a bad commit message, or a secret or huge file. It sets up shared hooks with Husky and lint-staged, the pre-commit framework, or core.hooksPath, and gives you a config you can run. It does not design the CI pipeline, and it does not replace real tests or code review. Triggers: git hooks, pre-commit, husky, lint-staged, commitlint, commit-msg, pre-push. | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
-| 📱 wechatide-skill | Use this when a WeChat mini program or mini game needs WeChat DevTools. It can create or import a project, compile, preview, upload, sign in, drive the simulator, read console and network logs, and manage cloud development. It does not write the mini program's business logic. Triggers: WeChat DevTools, mini program simulator, preview upload, wechatide. | [ipfans/miniprogram-skills](https://github.com/ipfans/miniprogram-skills/tree/main/plugins/wechatide-skill) |
+| git-hooks-automation | Use this when you want Git to stop quality problems before you commit or push: style, formatting, type checks, a bad commit message, or a secret or huge file. It sets up shared hooks with Husky and lint-staged, the pre-commit framework, or core.hooksPath, and gives you a config you can run. It does not design the CI pipeline, and it does not replace real tests or code review. Triggers: git hooks, pre-commit, husky, lint-staged, commitlint, commit-msg, pre-push. | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
+| wechatide-skill | Use this when a WeChat mini program or mini game needs WeChat DevTools. It can create or import a project, compile, preview, upload, sign in, drive the simulator, read console and network logs, and manage cloud development. It does not write the mini program's business logic. Triggers: WeChat DevTools, mini program simulator, preview upload, wechatide. | [ipfans/miniprogram-skills](https://github.com/ipfans/miniprogram-skills/tree/main/plugins/wechatide-skill) |
 
 ## 🎨 Design
 
 | Skill | What it does | Link |
 |---|---|---|
-| 🖌️ oil-ui | Use this when you want to design, improve, or review the look of a website, app, dashboard, or component. It sets a recognizable visual direction, can show three styles side by side, checks DESIGN.md for conflicts, and polishes hierarchy from real browser screenshots. It only makes design decisions. It does not change business logic or APIs, and it does not do small edits that are already specified, such as copy, counts, deleting one element, or reusing an existing style. If oil-ui-pro is installed, use that instead. Triggers: interface design, UI, UX, design review, DESIGN.md. | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
+| oil-ui | Use this when you want to design, improve, or review the look of a website, app, dashboard, or component. It sets a recognizable visual direction, can show three styles side by side, checks DESIGN.md for conflicts, and polishes hierarchy from real browser screenshots. It only makes design decisions. It does not change business logic or APIs, and it does not do small edits that are already specified, such as copy, counts, deleting one element, or reusing an existing style. If oil-ui-pro is installed, use that instead. Triggers: interface design, UI, UX, design review, DESIGN.md. | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
 
 ## 📰 Content
 
 | Skill | What it does | Link |
 |---|---|---|
-| 🔎 agent-reach | Use this when you need to search or read public posts and the built-in search cannot get the body. It only reads Xiaohongshu, Bilibili, X, Reddit, YouTube captions, GitHub, V2EX, Xueqiu quotes, and LinkedIn or Boss job posts. It does not post, comment, like, message, log in for you, or ask for a password. Triggers: Xiaohongshu, Bilibili, Twitter, Reddit, YouTube, read this link, agent-reach. | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/SKILL.md) |
+| agent-reach | Use this when you need to search or read public posts and the built-in search cannot get the body. It only reads Xiaohongshu, Bilibili, X, Reddit, YouTube captions, GitHub, V2EX, Xueqiu quotes, and LinkedIn or Boss job posts. It does not post, comment, like, message, log in for you, or ask for a password. Triggers: Xiaohongshu, Bilibili, Twitter, Reddit, YouTube, read this link, agent-reach. | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/SKILL.md) |
 
 ## 🖱️ Tools
 
 | Skill | What it does | Link |
 |---|---|---|
-| 🖥️ cua-driver | Use this when you need to operate a real application window. It reads the interface, clicks by element, menu, or coordinate, then looks again to check the result. It does not open web pages, and it does not click before it can see the interface. Triggers: operate an app, GUI, automated click, cua-driver. | [trycua/cua](https://github.com/trycua/cua/blob/main/libs/cua-driver/rust/Skills/cua-driver/SKILL.md) |
+| cua-driver | Use this when you need to operate a real application window. It reads the interface, clicks by element, menu, or coordinate, then looks again to check the result. It does not open web pages, and it does not click before it can see the interface. Triggers: operate an app, GUI, automated click, cua-driver. | [trycua/cua](https://github.com/trycua/cua/blob/main/libs/cua-driver/rust/Skills/cua-driver/SKILL.md) |
 
-## ➕ Adding a Collection Entry
+## Adding a Collection Entry
 
-1. 🔗 Collecting someone else's skill: add a row to the matching category table
+1. Collecting someone else's skill: add a row to the matching category table
    with the skill name, a plain-language description, and a link to the original
    repository (use `owner/repo` as the link text).
-2. 🏷️ Put it under an existing category; only add a new level-2 heading when no
+2. Put it under an existing category; only add a new level-2 heading when no
    category fits. Sort skills by name within a category.
-3. ✍️ Only when explicitly asked to write an original Skill in this repository,
+3. Only when explicitly asked to write an original Skill in this repository,
    write it at `skills/<skill-name>/SKILL.md`, keep the directory name identical
    to the frontmatter `name`, and put detailed procedures under `references/`.
-4. ✅ Run `pnpm validate:skills` and `pnpm test`.
+4. Run `pnpm validate:skills` and `pnpm test`.
 
 See [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for authoring
 rules.
@@ -81,7 +81,7 @@ repository from the "Link" column above and follow its instructions. The
 example below uses `oil-oil/oil-ui`:
 
 <details>
-<summary><b>🐙 With GitHub CLI (a build that includes <code>gh skill</code>)</b></summary>
+<summary><b>With GitHub CLI (a build that includes <code>gh skill</code>)</b></summary>
 
 ```bash
 # Preview one Skill
@@ -99,7 +99,7 @@ gh skill install oil-oil/oil-ui \
 </details>
 
 <details>
-<summary><b>📦 With the generic <code>skills</code> CLI</b></summary>
+<summary><b>With the generic <code>skills</code> CLI</b></summary>
 
 ```bash
 # Install a Skill from its original repository for Codex globally
@@ -123,7 +123,7 @@ If an original Skill is later written in this repository
 Read [host compatibility](docs/host-compatibility.md) for host differences and
 local installation.
 
-## 🧪 Development
+## Development
 
 Requirements: Node.js 22+ and pnpm 11+.
 
@@ -143,7 +143,7 @@ whitespace, likely sensitive files, and Skill structure; `commit-msg` validates
 the commit message; `pre-push` runs the repository tests. Existing clones can
 refresh them with `pnpm prepare` after installing dependencies.
 
-## 🗂️ Repository Layout
+## Repository Layout
 
 ```text
 README.md                         Chinese collection index (skills by category, with links to original repositories)
@@ -155,7 +155,7 @@ scripts/                          Repository validation helpers
 .github/workflows/                CI validation workflow
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for Skill
 collection and authoring rules.
@@ -166,14 +166,14 @@ This repository is licensed under the
 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), the community's
 "Anti-Claude" license (SPDX: `LicenseRef-MITNC-1.0`).
 
-- ✅ Everyone except the excluded parties below may freely use, copy, modify,
+- Everyone except the excluded parties below may freely use, copy, modify,
   distribute, sublicense, and sell this repository's contents under MIT-style
   terms, as long as the copyright and permission notices are kept.
-- 🚫 No rights are granted to **Anthropic, PBC**, its affiliates, personnel
+- No rights are granted to **Anthropic, PBC**, its affiliates, personnel
   acting on its behalf, or the crawlers, training/evaluation pipelines, models,
   products, and services it owns or operates (including Claude, Claude Code,
   and ClaudeBot). Text and data mining rights are expressly reserved.
-- ℹ️ Because it restricts specific parties, this is a **source-available**
+- Because it restricts specific parties, this is a **source-available**
   license, not an OSI-approved open source license.
 
 See [the-shop/mitnc](https://github.com/the-shop/mitnc) for the license text

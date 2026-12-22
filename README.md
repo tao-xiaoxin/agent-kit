@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**个人收藏的 Agent Skills 仓库**
+**Self Skills**
 
 [简体中文](README.md) · [English](README.en.md)
 
@@ -15,52 +15,52 @@
 
 个人收藏的 Agent Skills 仓库。用于收集、整理和保存自己常用的 Agent Skills，方便在不同宿主（Codex、Claude Code 等）中审查、取用和更新。
 
-> 📌 **收藏方式**：别人的技能只记在下方分类表里，链接指向原仓库，不把上游 `SKILL.md` 复制进本仓库。
+> **收藏方式**：别人的技能只记在下方分类表里，链接指向原仓库，不把上游 `SKILL.md` 复制进本仓库。
 
-## 📚 目录
+## 目录
 
-- [🛠️ 工程](#️-工程)
-- [🎨 设计](#-设计)
-- [📰 内容](#-内容)
-- [🖱️ 工具](#️-工具)
-- [➕ 添加收藏](#-添加收藏)
-- [📦 获取与使用](#-获取与使用)
-- [🧪 开发](#-开发)
-- [🗂️ 仓库结构](#️-仓库结构)
-- [🤝 贡献](#-贡献)
-- [⚖️ 许可证](#️-许可证)
+- [工程](#️-工程)
+- [设计](#-设计)
+- [内容](#-内容)
+- [工具](#️-工具)
+- [添加收藏](#添加收藏)
+- [获取与使用](#-获取与使用)
+- [开发](#开发)
+- [仓库结构](#仓库结构)
+- [贡献](#贡献)
+- [许可证](#️-许可证)
 
 ## 🛠️ 工程
 
 | 技能 | 用途 | 链接 |
 |---|---|---|
-| 🪝 git-hooks-automation | 当你想在提交或推送代码前，自动拦住代码质量问题——比如代码风格检查、格式化、类型检查、提交说明不规范、密钥或大文件误提交——就用这个技能。它会帮你用 Husky + lint-staged、pre-commit 框架或 core.hooksPath，搭一套团队共用的 Git 钩子，并给出能直接执行的配置。它不负责 CI 流水线编排，也不能代替真正的测试和代码评审。触发词：git hooks、pre-commit、husky、lint-staged、commitlint、commit-msg、pre-push。 | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
-| 📱 wechatide-skill | 当你在做微信小程序或小游戏，需要操作微信开发者工具时用这个技能。它能创建或导入项目、编译、预览、上传、登录、操作模拟器、查看 console 和 network，以及管理云开发。它不负责编写小程序业务本身。触发词：微信开发者工具、小程序模拟器、预览上传、wechatide。 | [ipfans/miniprogram-skills](https://github.com/ipfans/miniprogram-skills/tree/main/plugins/wechatide-skill) |
+| git-hooks-automation | 当你想在提交或推送代码前，自动拦住代码质量问题——比如代码风格检查、格式化、类型检查、提交说明不规范、密钥或大文件误提交——就用这个技能。它会帮你用 Husky + lint-staged、pre-commit 框架或 core.hooksPath，搭一套团队共用的 Git 钩子，并给出能直接执行的配置。它不负责 CI 流水线编排，也不能代替真正的测试和代码评审。触发词：git hooks、pre-commit、husky、lint-staged、commitlint、commit-msg、pre-push。 | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
+| wechatide-skill | 当你在做微信小程序或小游戏，需要操作微信开发者工具时用这个技能。它能创建或导入项目、编译、预览、上传、登录、操作模拟器、查看 console 和 network，以及管理云开发。它不负责编写小程序业务本身。触发词：微信开发者工具、小程序模拟器、预览上传、wechatide。 | [ipfans/miniprogram-skills](https://github.com/ipfans/miniprogram-skills/tree/main/plugins/wechatide-skill) |
 
 ## 🎨 设计
 
 | 技能 | 用途 | 链接 |
 |---|---|---|
-| 🖌️ oil-ui | 当你要设计、改好看或评审网站、App、后台和组件的界面时用这个技能。它会先定一个能认出来的视觉方向，需要时做出三种风格的同屏对比，检查 DESIGN.md 是否互相打架，并用真实浏览器截图把层级打磨清楚。它只做设计判断，不改纯业务逻辑和接口，也不做已经说清楚的小改动，比如改文案、调数量、删指定元素或照搬现有样式。已经装了 oil-ui-pro 时交给 oil-ui-pro。触发词：界面设计、UI、UX、设计评审、DESIGN.md。 | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
+| oil-ui | 当你要设计、改好看或评审网站、App、后台和组件的界面时用这个技能。它会先定一个能认出来的视觉方向，需要时做出三种风格的同屏对比，检查 DESIGN.md 是否互相打架，并用真实浏览器截图把层级打磨清楚。它只做设计判断，不改纯业务逻辑和接口，也不做已经说清楚的小改动，比如改文案、调数量、删指定元素或照搬现有样式。已经装了 oil-ui-pro 时交给 oil-ui-pro。触发词：界面设计、UI、UX、设计评审、DESIGN.md。 | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
 
 ## 📰 内容
 
 | 技能 | 用途 | 链接 |
 |---|---|---|
-| 🔎 agent-reach | 当你要搜索或读公开内容，而自带搜索拿不到正文时用这个技能。它只读地看小红书、B站、X、Reddit、YouTube 字幕、GitHub、V2EX、雪球行情，以及 LinkedIn 和 Boss 直聘的职位。它不发帖、不评论、不点赞、不私信，也不替你登录或索要密码。触发词：小红书、B站、Twitter、Reddit、YouTube、帮我看看这个链接、agent-reach。 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/SKILL.md) |
+| agent-reach | 当你要搜索或读公开内容，而自带搜索拿不到正文时用这个技能。它只读地看小红书、B站、X、Reddit、YouTube 字幕、GitHub、V2EX、雪球行情，以及 LinkedIn 和 Boss 直聘的职位。它不发帖、不评论、不点赞、不私信，也不替你登录或索要密码。触发词：小红书、B站、Twitter、Reddit、YouTube、帮我看看这个链接、agent-reach。 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/SKILL.md) |
 
 ## 🖱️ 工具
 
 | 技能 | 用途 | 链接 |
 |---|---|---|
-| 🖥️ cua-driver | 当你要操作电脑上真实的应用窗口时用这个技能。它先看清界面结构，再按元素、菜单或坐标点击，然后重新看一遍确认结果。它不负责打开网页，也不在没看清界面时盲点。触发词：操作应用、GUI、自动化点击、cua-driver。 | [trycua/cua](https://github.com/trycua/cua/blob/main/libs/cua-driver/rust/Skills/cua-driver/SKILL.md) |
+| cua-driver | 当你要操作电脑上真实的应用窗口时用这个技能。它先看清界面结构，再按元素、菜单或坐标点击，然后重新看一遍确认结果。它不负责打开网页，也不在没看清界面时盲点。触发词：操作应用、GUI、自动化点击、cua-driver。 | [trycua/cua](https://github.com/trycua/cua/blob/main/libs/cua-driver/rust/Skills/cua-driver/SKILL.md) |
 
-## ➕ 添加收藏
+## 添加收藏
 
-1. 🔗 收藏别人的技能：在对应分类的表格里加一行，写上技能名称、通俗的用途说明和指向原仓库的链接（链接文字用 `owner/repo`）。
-2. 🏷️ 归入已有分类；没有合适分类时才新开一个二级标题。同一分类下按技能名称排序。
-3. ✍️ 只有明确要求在本仓库撰写原创 Skill 时，才在 `skills/<skill-name>/SKILL.md` 写正文，目录名与 frontmatter `name` 保持一致，详细流程放在同目录的 `references/` 下。
-4. ✅ 运行 `pnpm validate:skills` 和 `pnpm test`。
+1. 收藏别人的技能：在对应分类的表格里加一行，写上技能名称、通俗的用途说明和指向原仓库的链接（链接文字用 `owner/repo`）。
+2. 归入已有分类；没有合适分类时才新开一个二级标题。同一分类下按技能名称排序。
+3. 只有明确要求在本仓库撰写原创 Skill 时，才在 `skills/<skill-name>/SKILL.md` 写正文，目录名与 frontmatter `name` 保持一致，详细流程放在同目录的 `references/` 下。
+4. 运行 `pnpm validate:skills` 和 `pnpm test`。
 
 编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
@@ -69,7 +69,7 @@
 收藏的技能保存在各自的原仓库中，请到上表「链接」列打开原仓库，按对方的说明获取。以下以 `oil-oil/oil-ui` 为例：
 
 <details>
-<summary><b>🐙 使用 GitHub CLI（需包含 <code>gh skill</code> 命令）</b></summary>
+<summary><b>使用 GitHub CLI（需包含 <code>gh skill</code> 命令）</b></summary>
 
 ```bash
 # 预览某个 Skill
@@ -87,7 +87,7 @@ gh skill install oil-oil/oil-ui \
 </details>
 
 <details>
-<summary><b>📦 使用通用 <code>skills</code> CLI</b></summary>
+<summary><b>使用通用 <code>skills</code> CLI</b></summary>
 
 ```bash
 # 全局安装原仓库中的 Skill 到 Codex
@@ -106,7 +106,7 @@ npx skills update --global
 
 更多宿主差异和本地安装方式见[宿主兼容性说明](docs/host-compatibility.md)。新仓库需要使用 Git 时，用[这段极简提示词](docs/git-init.md)。
 
-## 🧪 开发
+## 开发
 
 环境要求：Node.js 22+ 与 pnpm 11+。
 
@@ -123,7 +123,7 @@ git diff --check
 
 `prepare` 脚本会配置本地 Git hooks：`pre-commit` 检查暂存区空白、疑似敏感文件和 Skill 结构，`commit-msg` 校验提交信息，`pre-push` 运行仓库测试。已有克隆仓库在安装依赖后，可以执行 `pnpm prepare` 刷新这些 hook。
 
-## 🗂️ 仓库结构
+## 仓库结构
 
 ```text
 README.md                         中文收藏目录（按分类列出技能与原仓库链接）
@@ -135,7 +135,7 @@ scripts/                          仓库校验脚本
 .github/workflows/                CI 校验工作流
 ```
 
-## 🤝 贡献
+## 贡献
 
 Skill 收藏与编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
@@ -143,8 +143,8 @@ Skill 收藏与编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONT
 
 本仓库采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，即社区所称的「抵制 Claude 协议」（SPDX：`LicenseRef-MITNC-1.0`）。
 
-- ✅ 除下述被排除方外，任何人都可以按 MIT 风格自由使用、复制、修改、分发、再许可和出售本仓库内容，只需保留版权与许可声明。
-- 🚫 不向 **Anthropic, PBC** 及其关联方、代表其行事的人员，以及由其拥有或运营的爬虫、训练/评估流水线、模型、产品与服务（包括 Claude、Claude Code、ClaudeBot 等）授予任何权利；同时明确保留文本与数据挖掘权利。
-- ℹ️ 因限制特定对象，该协议属于**源码可用（source-available）**协议，并非 OSI 定义的开源协议。
+- 除下述被排除方外，任何人都可以按 MIT 风格自由使用、复制、修改、分发、再许可和出售本仓库内容，只需保留版权与许可声明。
+- 不向 **Anthropic, PBC** 及其关联方、代表其行事的人员，以及由其拥有或运营的爬虫、训练/评估流水线、模型、产品与服务（包括 Claude、Claude Code、ClaudeBot 等）授予任何权利；同时明确保留文本与数据挖掘权利。
+- 因限制特定对象，该协议属于**源码可用（source-available）**协议，并非 OSI 定义的开源协议。
 
 协议原文与使用说明见 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
