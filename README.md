@@ -11,9 +11,7 @@
 
 </div>
 
-个人收藏的 Agent Skills 仓库。用于收集、整理和保存自己常用的 Agent Skills，方便在不同宿主（Codex、Claude Code 等）中审查、取用和更新。
-
-> **收藏方式**：别人的技能只记在下方分类表里，链接指向原仓库，不把上游 `SKILL.md` 复制进本仓库。
+个人收藏的 Agent Skills 仓库，方便在 Codex、Claude Code 等宿主中审查、取用和更新。
 
 ## 目录
 
@@ -60,11 +58,9 @@
 3. 只有明确要求在本仓库撰写原创 Skill 时，才在 `skills/<skill-name>/SKILL.md` 写正文，目录名与 frontmatter `name` 保持一致，详细流程放在同目录的 `references/` 下。
 4. 运行 `pnpm validate:skills` 和 `pnpm test`。
 
-编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONTRIBUTING.md)。
-
 ## 📦 获取与使用
 
-收藏的技能保存在各自的原仓库中，请到上表「链接」列打开原仓库，按对方的说明获取。以下以 `oil-oil/oil-ui` 为例：
+从上表「链接」列打开原仓库，按其说明获取。以下以 `oil-oil/oil-ui` 为例：
 
 <details>
 <summary><b>使用 GitHub CLI（需包含 <code>gh skill</code> 命令）</b></summary>

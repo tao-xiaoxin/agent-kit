@@ -1,10 +1,7 @@
 # Host Compatibility
 
-This repository is a personal collection of Agent Skills. Other people's
-skills are listed in the category tables of [README.md](../README.md) and
-[README.en.md](../README.en.md), with links to their original repositories;
-their `SKILL.md` files are not copied here. Get a collected skill from its
-original repository and follow that repository's instructions.
+Collected skills are listed in [README.md](../README.md) and
+[README.en.md](../README.en.md); install them from their original repositories.
 
 Only an original Skill explicitly written in this repository lives at
 `skills/<name>/SKILL.md`. Such a Skill follows the open Agent Skills layout,

@@ -11,13 +11,8 @@
 
 </div>
 
-A personal collection of Agent Skills. This repository collects, organizes,
-and keeps the Skills I use, so they are easy to review, pick up, and update
+A personal collection of Agent Skills, easy to review, pick up, and update
 across hosts such as Codex and Claude Code.
-
-> **How skills are collected:** other people's skills are only listed in the
-> category tables below, with links to their original repositories. Upstream
-> `SKILL.md` files are not copied into this repository.
 
 ## Contents
 
@@ -69,14 +64,10 @@ across hosts such as Codex and Claude Code.
    to the frontmatter `name`, and put detailed procedures under `references/`.
 4. Run `pnpm validate:skills` and `pnpm test`.
 
-See [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for authoring
-rules.
-
 ## 📦 Getting and Using Skills
 
-Collected skills live in their own original repositories. Open the original
-repository from the "Link" column above and follow its instructions. The
-example below uses `oil-oil/oil-ui`:
+Open the original repository from the "Link" column above and follow its
+instructions. The example below uses `oil-oil/oil-ui`:
 
 <details>
 <summary><b>With GitHub CLI (a build that includes <code>gh skill</code>)</b></summary>
