@@ -163,8 +163,7 @@ collection and authoring rules.
 ## ⚖️ License
 
 This repository is licensed under the
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), the community's
-"Anti-Claude" license (SPDX: `LicenseRef-MITNC-1.0`).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (SPDX: `LicenseRef-MITNC-1.0`).
 
 - Everyone except the excluded parties below may freely use, copy, modify,
   distribute, sublicense, and sell this repository's contents under MIT-style

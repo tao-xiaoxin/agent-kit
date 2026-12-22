@@ -141,7 +141,7 @@ Skill 收藏与编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONT
 
 ## ⚖️ 许可证
 
-本仓库采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，即社区所称的「抵制 Claude 协议」（SPDX：`LicenseRef-MITNC-1.0`）。
+本仓库采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）。
 
 - 除下述被排除方外，任何人都可以按 MIT 风格自由使用、复制、修改、分发、再许可和出售本仓库内容，只需保留版权与许可声明。
 - 不向 **Anthropic, PBC** 及其关联方、代表其行事的人员，以及由其拥有或运营的爬虫、训练/评估流水线、模型、产品与服务（包括 Claude、Claude Code、ClaudeBot 等）授予任何权利；同时明确保留文本与数据挖掘权利。
