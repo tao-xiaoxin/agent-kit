@@ -1,18 +1,18 @@
 <div align="center">
 
-# Self Skills
+# Agent Kit
 
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
-[![Validate Skills](https://github.com/tao-xiaoxin/self-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/self-skills/actions/workflows/validate.yml)
+[![Validate Skills](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml)
 [![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-339933?logo=node.js&logoColor=white)](package.json)
 [![Hosts: Codex · Claude Code](https://img.shields.io/badge/Hosts-Codex%20%C2%B7%20Claude%20Code-111827)](docs/host-compatibility.md)
-[![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/self-skills?label=Last%20commit)](https://github.com/tao-xiaoxin/self-skills/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/agent-kit?label=Last%20commit)](https://github.com/tao-xiaoxin/agent-kit/commits/main)
 
 </div>
 
-个人收藏的 Agent Skills 仓库，方便在 Codex、Claude Code 等宿主中审查、取用和更新。
+个人收藏的 Agent Skills 和 MCP servers 仓库，方便在 Codex、Claude Code 等宿主中审查、取用和更新。
 
 ## 目录
 
@@ -20,6 +20,7 @@
 - [设计](#-设计)
 - [内容](#-内容)
 - [工具](#️-工具)
+- [MCP](#-mcp)
 - [添加收藏](#添加收藏)
 - [获取与使用](#-获取与使用)
 - [开发](#开发)
@@ -52,12 +53,20 @@
 |---|---|---|
 | cua-driver | 当你要操作电脑上真实的应用窗口时用这个技能。它先看清界面结构，再按元素、菜单或坐标点击，然后重新看一遍确认结果。它不负责打开网页，也不在没看清界面时盲点。触发词：操作应用、GUI、自动化点击、cua-driver。 | [trycua/cua](https://github.com/trycua/cua/blob/main/libs/cua-driver/rust/Skills/cua-driver/SKILL.md) |
 
+## 🔌 MCP
+
+暂无收藏。
+
+| 名称 | 用途 | 链接 |
+|---|---|---|
+
 ## 添加收藏
 
 1. 收藏别人的技能：在对应分类的表格里加一行，写上技能名称、通俗的用途说明和指向原仓库的链接（链接文字用 `owner/repo`）。
-2. 归入已有分类；没有合适分类时才新开一个二级标题。同一分类下按技能名称排序。
-3. 只有明确要求在本仓库撰写原创 Skill 时，才在 `skills/<skill-name>/SKILL.md` 写正文，目录名与 frontmatter `name` 保持一致，详细流程放在同目录的 `references/` 下。
-4. 运行 `pnpm validate:skills` 和 `pnpm test`。
+2. 收藏 MCP：在 MCP 分区的表格里加一行，写上名称、用途和指向原仓库的链接（链接文字用 `owner/repo`）。
+3. 新增条目归入已有分类；没有合适分类时才新开一个二级标题。同一分类下按技能名称排序。中英文保持对应。
+4. 只有明确要求在本仓库撰写原创 Skill 时，才在 `skills/<skill-name>/SKILL.md` 写正文，目录名与 frontmatter `name` 保持一致，详细流程放在同目录的 `references/` 下。
+5. 运行 `pnpm validate:skills` 和 `pnpm test`。
 
 ## 📦 获取与使用
 
@@ -97,7 +106,7 @@ npx skills update --global
 
 </details>
 
-如果之后在本仓库（`tao-xiaoxin/self-skills`）撰写了原创 Skill，把上面命令里的仓库换成 `tao-xiaoxin/self-skills`，并用 `--skill <skill-name>` 指定即可。
+如果之后在本仓库（`tao-xiaoxin/agent-kit`）撰写了原创 Skill，把上面命令里的仓库换成 `tao-xiaoxin/agent-kit`，并用 `--skill <skill-name>` 指定即可。MCP 按对应原仓库的说明配置。
 
 更多宿主差异和本地安装方式见[宿主兼容性说明](docs/host-compatibility.md)。新仓库需要使用 Git 时，用[这段极简提示词](docs/git-init.md)。
 
@@ -121,8 +130,8 @@ git diff --check
 ## 仓库结构
 
 ```text
-README.md                         中文收藏目录（按分类列出技能与原仓库链接）
-README.en.md                      英文收藏目录
+README.md                         中文收藏目录（按分类列出技能、MCP 与原仓库链接）
+README.en.md                      英文收藏目录（含 Skills 与 MCP）
 skills/README.md                  收藏规则说明
 docs/                             宿主兼容性与新仓库 Git 提示词
 scripts/                          仓库校验脚本
@@ -132,7 +141,7 @@ scripts/                          仓库校验脚本
 
 ## 贡献
 
-Skill 收藏与编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONTRIBUTING.md)。
+Skill 与 MCP 的收藏及编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## ⚖️ 许可证
 

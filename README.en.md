@@ -1,19 +1,19 @@
 <div align="center">
 
-# Self Skills
+# Agent Kit
 
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
-[![Validate Skills](https://github.com/tao-xiaoxin/self-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/self-skills/actions/workflows/validate.yml)
+[![Validate Skills](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml)
 [![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-339933?logo=node.js&logoColor=white)](package.json)
 [![Hosts: Codex · Claude Code](https://img.shields.io/badge/Hosts-Codex%20%C2%B7%20Claude%20Code-111827)](docs/host-compatibility.md)
-[![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/self-skills?label=Last%20commit)](https://github.com/tao-xiaoxin/self-skills/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/agent-kit?label=Last%20commit)](https://github.com/tao-xiaoxin/agent-kit/commits/main)
 
 </div>
 
-A personal collection of Agent Skills, easy to review, pick up, and update
-across hosts such as Codex and Claude Code.
+A personal collection of Agent Skills and MCP servers, easy to review, pick up,
+and update across hosts such as Codex and Claude Code.
 
 ## Contents
 
@@ -21,8 +21,9 @@ across hosts such as Codex and Claude Code.
 - [Design](#-design)
 - [Content](#-content)
 - [Tools](#️-tools)
+- [MCP](#-mcp)
 - [Adding a Collection Entry](#adding-a-collection-entry)
-- [Getting and Using Skills](#-getting-and-using-skills)
+- [Getting and Using](#-getting-and-using)
 - [Development](#development)
 - [Repository Layout](#repository-layout)
 - [Contributing](#contributing)
@@ -53,19 +54,30 @@ across hosts such as Codex and Claude Code.
 |---|---|---|
 | cua-driver | Use this when you need to operate a real application window. It reads the interface, clicks by element, menu, or coordinate, then looks again to check the result. It does not open web pages, and it does not click before it can see the interface. Triggers: operate an app, GUI, automated click, cua-driver. | [trycua/cua](https://github.com/trycua/cua/blob/main/libs/cua-driver/rust/Skills/cua-driver/SKILL.md) |
 
+## 🔌 MCP
+
+No entries yet.
+
+| Name | What it does | Link |
+|---|---|---|
+
 ## Adding a Collection Entry
 
 1. Collecting someone else's skill: add a row to the matching category table
    with the skill name, a plain-language description, and a link to the original
    repository (use `owner/repo` as the link text).
-2. Put it under an existing category; only add a new level-2 heading when no
-   category fits. Sort skills by name within a category.
-3. Only when explicitly asked to write an original Skill in this repository,
+2. Collecting an MCP server: add a row to the MCP table with the name, a
+   plain-language description, and a link to the original repository (use
+   `owner/repo` as the link text).
+3. Put new entries under an existing category; only add a new level-2 heading
+   when no category fits. Sort skills by name within a category. Keep Chinese
+   and English in sync.
+4. Only when explicitly asked to write an original Skill in this repository,
    write it at `skills/<skill-name>/SKILL.md`, keep the directory name identical
    to the frontmatter `name`, and put detailed procedures under `references/`.
-4. Run `pnpm validate:skills` and `pnpm test`.
+5. Run `pnpm validate:skills` and `pnpm test`.
 
-## 📦 Getting and Using Skills
+## 📦 Getting and Using
 
 Open the original repository from the "Link" column above and follow its
 instructions. The example below uses `oil-oil/oil-ui`:
@@ -107,8 +119,9 @@ Skills.
 </details>
 
 If an original Skill is later written in this repository
-(`tao-xiaoxin/self-skills`), replace the repository in the commands above with
-`tao-xiaoxin/self-skills` and select it with `--skill <skill-name>`.
+(`tao-xiaoxin/agent-kit`), replace the repository in the commands above with
+`tao-xiaoxin/agent-kit` and select it with `--skill <skill-name>`. For MCP
+servers, configure them according to the original repository's instructions.
 
 Read [host compatibility](docs/host-compatibility.md) for host differences and
 local installation.
@@ -136,8 +149,8 @@ refresh them with `pnpm prepare` after installing dependencies.
 ## Repository Layout
 
 ```text
-README.md                         Chinese collection index (skills by category, with links to original repositories)
-README.en.md                      English collection index
+README.md                         Chinese collection index (skills and MCP by category, with links to original repositories)
+README.en.md                      English collection index (Skills and MCP)
 skills/README.md                  Collection rules
 docs/                             Host compatibility and Git init prompt
 scripts/                          Repository validation helpers
@@ -148,7 +161,7 @@ scripts/                          Repository validation helpers
 ## Contributing
 
 Read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for Skill
-collection and authoring rules.
+and MCP collection and authoring rules.
 
 ## ⚖️ License
 

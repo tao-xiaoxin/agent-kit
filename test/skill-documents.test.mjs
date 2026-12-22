@@ -13,10 +13,10 @@ async function source(relativePath) {
   return readFile(path.join(root, relativePath), 'utf8');
 }
 
-test('package identifies the repository as self-skills', async () => {
+test('package identifies the repository as agent-kit', async () => {
   const pkg = JSON.parse(await source('package.json'));
 
-  assert.equal(pkg.name, 'self-skills');
+  assert.equal(pkg.name, 'agent-kit');
   assert.match(pkg.description, /personal collection/i);
 });
 
@@ -24,15 +24,18 @@ test('README describes the personal collection and installation', async () => {
   const readme = await source('README.md');
   const readmeEn = await source('README.en.md');
 
-  assert.match(readme, /^# Self Skills$/m);
+  assert.match(readme, /^# Agent Kit$/m);
   assert.match(readme, /个人收藏/);
-  assert.match(readme, /tao-xiaoxin\/self-skills/);
+  assert.match(readme, /tao-xiaoxin\/agent-kit/);
   assert.match(readme, /--agent codex/);
   assert.match(readme, /--agent claude-code/);
 
-  assert.match(readmeEn, /^# Self Skills$/m);
+  assert.match(readmeEn, /^# Agent Kit$/m);
   assert.match(readmeEn, /personal collection/i);
-  assert.match(readmeEn, /tao-xiaoxin\/self-skills/);
+  assert.match(readmeEn, /tao-xiaoxin\/agent-kit/);
+
+  assert.match(readme, /^## 🔌 MCP$/m);
+  assert.match(readmeEn, /^## 🔌 MCP$/m);
 });
 
 test('generic Git workflow Skills are removed', async () => {

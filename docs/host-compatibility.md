@@ -1,7 +1,8 @@
 # Host Compatibility
 
-Collected skills are listed in [README.md](../README.md) and
-[README.en.md](../README.en.md); install them from their original repositories.
+Collected Skills and MCP servers are listed in [README.md](../README.md) and
+[README.en.md](../README.en.md); install or configure them from their original
+repositories.
 
 Only an original Skill explicitly written in this repository lives at
 `skills/<name>/SKILL.md`. Such a Skill follows the open Agent Skills layout,
@@ -61,14 +62,14 @@ does not discover an arbitrary local directory unless it is first added as a
 package/source.
 
 For an original Skill written in this repository, use
-`npx skills add tao-xiaoxin/self-skills --skill <skill-name> --global --agent codex --yes`.
+`npx skills add tao-xiaoxin/agent-kit --skill <skill-name> --global --agent codex --yes`.
 
 Model selection remains a host-level setting. This repository does not install
 a separate provider, model profile, or child-agent bridge.
 
 ## Codex
 
-Install through `gh skill install --agent codex`. Choose Skills from this
+Install through `gh skill install --agent codex`. Choose Skills and MCP servers from this
 personal collection explicitly; collecting a Skill does not imply that
 it should run automatically.
 
