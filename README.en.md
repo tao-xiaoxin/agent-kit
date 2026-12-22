@@ -5,13 +5,13 @@
 A personal collection of Agent Skills. This repository collects, organizes,
 and keeps the Skills I use across hosts such as Codex and Claude Code.
 
-The repository follows the `skills/<skill-name>/SKILL.md` layout. The generic
-Git workflow Skills have been removed; no Skills are currently collected, and
-personal Skills will be added as needed.
+The repository follows the `skills/<skill-name>/SKILL.md` layout.
 
-## Skills
+## Engineering
 
-No Skills are currently collected.
+| Skill | What it does | Link |
+|---|---|---|
+| git-hooks-automation | Stops format, commit message, secret, and large-file problems in seconds, before CI | [SKILL.md](skills/git-hooks-automation/SKILL.md) |
 
 To add a Skill:
 
@@ -71,12 +71,6 @@ Requirements: Node.js 22+ and pnpm 11+.
 ```bash
 pnpm install
 
-# Create a guided Conventional Commit
-pnpm commit
-
-# Validate the latest commit message
-pnpm lint:commit
-
 # Validate Skill structure and repository tests
 pnpm validate:skills
 pnpm test
@@ -103,9 +97,8 @@ scripts/                          Repository validation helpers
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) for the commit convention, validation
-commands, and Skill authoring rules. [AGENTS.md](AGENTS.md) is the repository
-instruction file for coding agents.
+Read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for Skill
+authoring rules.
 
 ## License
 

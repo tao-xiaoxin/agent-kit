@@ -4,11 +4,13 @@
 
 个人收藏的 Agent Skills 仓库。用于收集、整理和保存自己常用的 Agent Skills，方便在不同宿主（Codex、Claude Code 等）中审查、安装和更新。
 
-仓库遵循通用布局 `skills/<skill-name>/SKILL.md`。通用 Git 工作流 Skills 已移除；当前尚未收录新的 Skills，后续按个人需要逐步添加。
+仓库遵循通用布局 `skills/<skill-name>/SKILL.md`。
 
-## Skills
+## 工程
 
-目前暂无收录的 Skills。
+| 技能 | 用途 | 链接 |
+|---|---|---|
+| git-hooks-automation | 提交前几秒拦住格式、提交说明、密钥和大文件，不用等 CI | [SKILL.md](skills/git-hooks-automation/SKILL.md) |
 
 添加一个 Skill：
 
@@ -62,12 +64,6 @@ npx skills update --global
 ```bash
 pnpm install
 
-# 交互式创建 Conventional Commit
-pnpm commit
-
-# 校验最新一条提交信息
-pnpm lint:commit
-
 # 校验 Skill 结构和仓库测试
 pnpm validate:skills
 pnpm test
@@ -91,7 +87,7 @@ scripts/                          仓库校验脚本
 
 ## 贡献
 
-提交规范、校验命令和 Skill 编写要求请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。[AGENTS.md](AGENTS.md) 是供 Coding Agent 使用的仓库指令文件。
+Skill 编写要求见 [AGENTS.md](AGENTS.md) 与 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 许可证
 

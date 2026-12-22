@@ -49,9 +49,7 @@ personal collection explicitly; installing the repository does not imply that
 every Skill should run automatically.
 
 Codex approval and sandbox settings remain the authority for whether the host
-may execute a command. Keep this repository's `AGENTS.md` available in local
-development so repository-level safety rules are discovered together with the
-Skills.
+may execute a command.
 
 ## Claude Code
 
@@ -65,8 +63,7 @@ repository does not ship Git workflow Skills or project hooks.
 
 When `gh skill` is unavailable, copy a Skill directory into the host's project
 Skill directory according to that host's documentation. Keep the entire
-directory, including `references/`; copying only `SKILL.md` removes the detailed
-policy and recovery guidance.
+directory, including `references/`.
 
 Do not add host-specific installation metadata to source `SKILL.md` files. The
 distribution tool owns its installed-copy metadata.
