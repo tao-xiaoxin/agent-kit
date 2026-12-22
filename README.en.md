@@ -1,65 +1,97 @@
 # Self Skills
 
-[简体中文](README.md)
+<div align="center">
+
+**A personal collection of Agent Skills**
+
+[简体中文](README.md) · [English](README.en.md)
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![Validate Skills](https://github.com/tao-xiaoxin/self-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/self-skills/actions/workflows/validate.yml)
+[![GitHub stars](https://img.shields.io/github/stars/tao-xiaoxin/self-skills?style=flat&logo=github&label=Stars)](https://github.com/tao-xiaoxin/self-skills/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/self-skills?label=Last%20commit)](https://github.com/tao-xiaoxin/self-skills/commits/main)
+
+</div>
 
 A personal collection of Agent Skills. This repository collects, organizes,
-and keeps the Skills I use across hosts such as Codex and Claude Code.
+and keeps the Skills I use, so they are easy to review, pick up, and update
+across hosts such as Codex and Claude Code.
 
-The repository follows the `skills/<skill-name>/SKILL.md` layout.
+> 📌 **How skills are collected:** other people's skills are only listed in the
+> category tables below, with links to their original repositories. Upstream
+> `SKILL.md` files are not copied into this repository.
 
-## Engineering
+## 📚 Contents
+
+- [🛠️ Engineering](#️-engineering)
+- [🎨 Design](#-design)
+- [➕ Adding a Collection Entry](#-adding-a-collection-entry)
+- [📦 Getting and Using Skills](#-getting-and-using-skills)
+- [🧪 Development](#-development)
+- [🗂️ Repository Layout](#️-repository-layout)
+- [🤝 Contributing](#-contributing)
+- [⚖️ License](#️-license)
+
+## 🛠️ Engineering
 
 | Skill | What it does | Link |
 |---|---|---|
-| git-hooks-automation | Use this when you want Git to stop quality problems before you commit or push: style, formatting, type checks, a bad commit message, or a secret or huge file. It sets up shared hooks with Husky and lint-staged, the pre-commit framework, or core.hooksPath, and gives you a config you can run. It does not design the CI pipeline, and it does not replace real tests or code review. Triggers: git hooks, pre-commit, husky, lint-staged, commitlint, commit-msg, pre-push. | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
+| 🪝 git-hooks-automation | Use this when you want Git to stop quality problems before you commit or push: style, formatting, type checks, a bad commit message, or a secret or huge file. It sets up shared hooks with Husky and lint-staged, the pre-commit framework, or core.hooksPath, and gives you a config you can run. It does not design the CI pipeline, and it does not replace real tests or code review. Triggers: git hooks, pre-commit, husky, lint-staged, commitlint, commit-msg, pre-push. | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
 
-## Design
+## 🎨 Design
 
 | Skill | What it does | Link |
 |---|---|---|
-| oil-ui | Use this when you want to design, improve, or review the look of a website, app, dashboard, or component. It sets a recognizable visual direction, can show three styles side by side, checks DESIGN.md for conflicts, and polishes hierarchy from real browser screenshots. It only makes design decisions. It does not change business logic or APIs, and it does not do small edits that are already specified, such as copy, counts, deleting one element, or reusing an existing style. If oil-ui-pro is installed, use that instead. Triggers: interface design, UI, UX, design review, DESIGN.md. | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
+| 🖌️ oil-ui | Use this when you want to design, improve, or review the look of a website, app, dashboard, or component. It sets a recognizable visual direction, can show three styles side by side, checks DESIGN.md for conflicts, and polishes hierarchy from real browser screenshots. It only makes design decisions. It does not change business logic or APIs, and it does not do small edits that are already specified, such as copy, counts, deleting one element, or reusing an existing style. If oil-ui-pro is installed, use that instead. Triggers: interface design, UI, UX, design review, DESIGN.md. | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
 
-To add a Skill:
+## ➕ Adding a Collection Entry
 
-1. Create `skills/<skill-name>/SKILL.md` and keep the directory name identical
-   to the frontmatter `name`.
-2. Put detailed procedures, templates, or recovery notes under the Skill's
-   `references/` directory.
-3. Run `pnpm validate:skills` and `pnpm test`.
+1. 🔗 Collecting someone else's skill: add a row to the matching category table
+   with the skill name, a plain-language description, and a link to the original
+   repository (use `owner/repo` as the link text).
+2. 🏷️ Put it under an existing category; only add a new level-2 heading when no
+   category fits. Sort skills by name within a category.
+3. ✍️ Only when explicitly asked to write an original Skill in this repository,
+   write it at `skills/<skill-name>/SKILL.md`, keep the directory name identical
+   to the frontmatter `name`, and put detailed procedures under `references/`.
+4. ✅ Run `pnpm validate:skills` and `pnpm test`.
 
 See [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for authoring
 rules.
 
-## Install
+## 📦 Getting and Using Skills
 
-Use a GitHub CLI build that includes `gh skill`:
+Collected skills live in their own original repositories. Open the original
+repository from the "Link" column above and follow its instructions. The
+example below uses `oil-oil/oil-ui`:
+
+<details>
+<summary><b>🐙 With GitHub CLI (a build that includes <code>gh skill</code>)</b></summary>
 
 ```bash
 # Preview one Skill
-gh skill preview tao-xiaoxin/self-skills <skill-name>
+gh skill preview oil-oil/oil-ui
 
 # Install one Skill for Codex in the current project
-gh skill install tao-xiaoxin/self-skills <skill-name> \
+gh skill install oil-oil/oil-ui \
   --agent codex --scope project
 
 # Install one Skill for Claude Code in the current project
-gh skill install tao-xiaoxin/self-skills <skill-name> \
+gh skill install oil-oil/oil-ui \
   --agent claude-code --scope project
-
-# Install every Skill for a user-wide Codex setup
-gh skill install tao-xiaoxin/self-skills --all \
-  --agent codex --scope user
 ```
 
-Use the generic `skills` CLI:
+</details>
+
+<details>
+<summary><b>📦 With the generic <code>skills</code> CLI</b></summary>
 
 ```bash
-# Install one Skill from this repository for Codex globally
-npx skills add tao-xiaoxin/self-skills \
-  --skill <skill-name> --global --agent codex --yes
+# Install a Skill from its original repository for Codex globally
+npx skills add oil-oil/oil-ui --global --agent codex --yes
 
 # Update one installed Skill, or all globally installed Skills
-npx skills update <skill-name> --global
+npx skills update oil-ui --global
 npx skills update --global
 ```
 
@@ -67,10 +99,16 @@ npx skills update --global
 and its source was recorded by that CLI. `update --global` updates all global
 Skills.
 
+</details>
+
+If an original Skill is later written in this repository
+(`tao-xiaoxin/self-skills`), replace the repository in the commands above with
+`tao-xiaoxin/self-skills` and select it with `--skill <skill-name>`.
+
 Read [host compatibility](docs/host-compatibility.md) for host differences and
 local installation.
 
-## Develop
+## 🧪 Development
 
 Requirements: Node.js 22+ and pnpm 11+.
 
@@ -90,22 +128,38 @@ whitespace, likely sensitive files, and Skill structure; `commit-msg` validates
 the commit message; `pre-push` runs the repository tests. Existing clones can
 refresh them with `pnpm prepare` after installing dependencies.
 
-## Repository Layout
+## 🗂️ Repository Layout
 
 ```text
-skills/<skill-name>/SKILL.md      Portable, installable Skill entry point
-skills/<skill-name>/references/   Detailed procedures and templates
-.husky/                           Local Git hooks
+README.md                         Chinese collection index (skills by category, with links to original repositories)
+README.en.md                      English collection index
+skills/README.md                  Collection rules
 docs/                             Host compatibility and Git init prompt
 scripts/                          Repository validation helpers
+.husky/                           Local Git hooks
 .github/workflows/                CI validation workflow
 ```
 
-## Contributing
+## 🤝 Contributing
 
 Read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for Skill
-authoring rules.
+collection and authoring rules.
 
-## License
+## ⚖️ License
 
-[Apache License 2.0](LICENSE)
+This repository is licensed under the
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), the community's
+"Anti-Claude" license (SPDX: `LicenseRef-MITNC-1.0`).
+
+- ✅ Everyone except the excluded parties below may freely use, copy, modify,
+  distribute, sublicense, and sell this repository's contents under MIT-style
+  terms, as long as the copyright and permission notices are kept.
+- 🚫 No rights are granted to **Anthropic, PBC**, its affiliates, personnel
+  acting on its behalf, or the crawlers, training/evaluation pipelines, models,
+  products, and services it owns or operates (including Claude, Claude Code,
+  and ClaudeBot). Text and data mining rights are expressly reserved.
+- ℹ️ Because it restricts specific parties, this is a **source-available**
+  license, not an OSI-approved open source license.
+
+See [the-shop/mitnc](https://github.com/the-shop/mitnc) for the license text
+and usage notes.
