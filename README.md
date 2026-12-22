@@ -21,7 +21,7 @@
 - 写入类 Skills 不会默认使用 `git add .`、`git add -A`、`git commit -a`、强制推送、删除远端引用、自动合并或改写历史。
 - `main`、`master` 和 `release/*` 默认视为受保护目标；除非用户明确指定并确认目标，否则不会对其执行写入操作。
 - 常规提交流程不得暂存疑似凭据或私钥的文件。
-- Skill 文本是工作指引，不是权限系统。敏感操作仍应依赖宿主审批、Git hooks、分支保护和结构化工具等强制措施。详见[安全模型](docs/security-model.md)。
+- Skill 文本不是权限系统。敏感操作仍应依赖宿主审批、Git hooks、分支保护和结构化工具等强制措施。详见[安全模型](docs/security-model.md)。
 
 ## 使用 GitHub CLI 安装
 
