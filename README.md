@@ -12,6 +12,12 @@
 |---|---|---|
 | git-hooks-automation | 当你想在提交或推送代码前，自动拦住代码质量问题——比如代码风格检查、格式化、类型检查、提交说明不规范、密钥或大文件误提交——就用这个技能。它会帮你用 Husky + lint-staged、pre-commit 框架或 core.hooksPath，搭一套团队共用的 Git 钩子，并给出能直接执行的配置。它不负责 CI 流水线编排，也不能代替真正的测试和代码评审。触发词：git hooks、pre-commit、husky、lint-staged、commitlint、commit-msg、pre-push。 | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
 
+## 设计
+
+| 技能 | 用途 | 链接 |
+|---|---|---|
+| oil-ui | 当你要设计、改好看或评审网站、App、后台和组件的界面时用这个技能。它会先定一个能认出来的视觉方向，需要时做出三种风格的同屏对比，检查 DESIGN.md 是否互相打架，并用真实浏览器截图把层级打磨清楚。它只做设计判断，不改纯业务逻辑和接口，也不做已经说清楚的小改动，比如改文案、调数量、删指定元素或照搬现有样式。已经装了 oil-ui-pro 时交给 oil-ui-pro。触发词：界面设计、UI、UX、设计评审、DESIGN.md。 | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
+
 添加一个 Skill：
 
 1. 在 `skills/<skill-name>/` 下创建 `SKILL.md`，目录名与 frontmatter `name` 保持一致。

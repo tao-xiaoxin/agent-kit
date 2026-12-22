@@ -13,6 +13,12 @@ The repository follows the `skills/<skill-name>/SKILL.md` layout.
 |---|---|---|
 | git-hooks-automation | Use this when you want Git to stop quality problems before you commit or push: style, formatting, type checks, a bad commit message, or a secret or huge file. It sets up shared hooks with Husky and lint-staged, the pre-commit framework, or core.hooksPath, and gives you a config you can run. It does not design the CI pipeline, and it does not replace real tests or code review. Triggers: git hooks, pre-commit, husky, lint-staged, commitlint, commit-msg, pre-push. | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
 
+## Design
+
+| Skill | What it does | Link |
+|---|---|---|
+| oil-ui | Use this when you want to design, improve, or review the look of a website, app, dashboard, or component. It sets a recognizable visual direction, can show three styles side by side, checks DESIGN.md for conflicts, and polishes hierarchy from real browser screenshots. It only makes design decisions. It does not change business logic or APIs, and it does not do small edits that are already specified, such as copy, counts, deleting one element, or reusing an existing style. If oil-ui-pro is installed, use that instead. Triggers: interface design, UI, UX, design review, DESIGN.md. | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) |
+
 To add a Skill:
 
 1. Create `skills/<skill-name>/SKILL.md` and keep the directory name identical
