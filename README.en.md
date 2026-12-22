@@ -6,8 +6,7 @@
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Validate Skills](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml/badge.svg)](https://github.com/tao-xiaoxin/agent-kit/actions/workflows/validate.yml)
-[![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-339933?logo=node.js&logoColor=white)](package.json)
-[![Hosts: Codex · Claude Code](https://img.shields.io/badge/Hosts-Codex%20%C2%B7%20Claude%20Code-111827)](docs/host-compatibility.md)
+[![Collection: Skills · MCP](https://img.shields.io/badge/Collection-Skills%20%C2%B7%20MCP-2563eb)](#)
 [![Last commit](https://img.shields.io/github/last-commit/tao-xiaoxin/agent-kit?label=Last%20commit)](https://github.com/tao-xiaoxin/agent-kit/commits/main)
 
 </div>
