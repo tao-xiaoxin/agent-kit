@@ -1,39 +1,54 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
+import process from 'node:process';
 import test from 'node:test';
+import { promisify } from 'node:util';
 
+const execFileAsync = promisify(execFile);
 const root = path.resolve(import.meta.dirname, '..');
 
 async function source(relativePath) {
   return readFile(path.join(root, relativePath), 'utf8');
 }
 
-test('README documents Codex and Claude Code installation', async () => {
-  const readme = await source('README.md');
+test('package identifies the repository as self-skills', async () => {
+  const pkg = JSON.parse(await source('package.json'));
 
-  assert.match(readme, /--agent codex/);
-  assert.match(readme, /--agent claude-code/);
-  assert.match(readme, /gh skill publish --dry-run/);
+  assert.equal(pkg.name, 'self-skills');
+  assert.match(pkg.description, /personal collection/i);
 });
 
-test('all MVP Skills have a matching frontmatter name', async () => {
+test('README describes the personal collection and installation', async () => {
+  const readme = await source('README.md');
+  const readmeEn = await source('README.en.md');
+
+  assert.match(readme, /^# Self Skills$/m);
+  assert.match(readme, /个人收藏/);
+  assert.match(readme, /tao-xiaoxin\/self-skills/);
+  assert.match(readme, /--agent codex/);
+  assert.match(readme, /--agent claude-code/);
+
+  assert.match(readmeEn, /^# Self Skills$/m);
+  assert.match(readmeEn, /personal collection/i);
+  assert.match(readmeEn, /tao-xiaoxin\/self-skills/);
+});
+
+test('generic Git workflow Skills are removed', async () => {
+  const entries = await readdir(path.join(root, 'skills'));
+
   for (const name of ['git-status', 'git-commit', 'git-push', 'git-pull-request']) {
-    const skill = await source(`skills/${name}/SKILL.md`);
-    assert.match(skill, new RegExp(`^name: ${name}$`, 'm'));
-    assert.match(skill, /^description: /m);
-    assert.match(skill, /^## (Safety Rules|Non-Negotiable Safety Rules)$/m);
-    assert.match(skill, /^## Workflow$/m);
-    assert.match(skill, /^## Result Format$/m);
+    assert.equal(entries.includes(name), false, `${name} should not exist`);
   }
 });
 
-test('write Skills document separated side effects', async () => {
-  const commit = await source('skills/git-commit/SKILL.md');
-  const push = await source('skills/git-push/SKILL.md');
-  const pullRequest = await source('skills/git-pull-request/SKILL.md');
+test('repository validator accepts the current collection', async () => {
+  const { stdout } = await execFileAsync(
+    process.execPath,
+    ['scripts/validate-skills.mjs'],
+    { cwd: root },
+  );
 
-  assert.match(commit, /does \*\*not\*\* imply a push/i);
-  assert.match(push, /does not create a commit/i);
-  assert.match(pullRequest, /does not push the branch/i);
+  assert.match(stdout, /Validated \d+ Skill directories|No Skill directories found/);
 });

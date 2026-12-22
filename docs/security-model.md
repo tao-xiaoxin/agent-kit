@@ -8,9 +8,10 @@ permissions, Git hooks, branch protection, or secret scanning.
 
 This repository therefore uses defense in depth:
 
-1. **Skill procedure:** explicit intent, narrow staging, and dangerous-command
+1. **Skill procedure:** explicit intent, narrow scope, and dangerous-command
    refusal.
-2. **Local checks:** commit-message hooks and repository structure validation.
+2. **Local checks:** Git hooks for staged files, commit messages, and
+   repository structure validation.
 3. **Repository controls:** protected branches and pull-request review rules.
 4. **Remote controls:** secret scanning and push protection when available.
 5. **Host controls:** approvals, sandboxing, and optional structured MCP tools.
@@ -29,8 +30,9 @@ The normal workflows must not perform these operations:
 
 ## Sensitive Files
 
-The `git-commit` workflow treats the following as blocked unless a separate,
-human-reviewed exception policy exists:
+Skills that stage, commit, generate public artifacts, or create public GitHub
+content treat the following as blocked unless a separate, human-reviewed
+exception policy exists:
 
 - `.env`, `.env.*`, `.npmrc`, `.pypirc`, and `.netrc`
 - `*.pem`, `*.key`, `id_rsa`, and `id_ed25519`
@@ -40,6 +42,12 @@ human-reviewed exception policy exists:
 The agent should not print suspected secret contents while diagnosing a blocked
 file. Prefer reporting a redacted path and requesting that the user remove the
 secret or rotate it before continuing.
+
+## Non-Text Assets
+
+Treat binary assets and embedded `data:` payloads as untrusted until their
+relevant metadata has been inspected. A safe filename, valid checksum, or
+successful rendering is not proof that an asset is safe to publish.
 
 ## Future Structured Tooling
 

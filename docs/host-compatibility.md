@@ -7,15 +7,15 @@ copies it into each host's configured project or user scope.
 ## GitHub CLI Distribution
 
 ```bash
-# Validate a local checkout before publishing
-gh skill publish /root/workspace/coding-skills --dry-run
+# Validate the local checkout (requires at least one Skill)
+gh skill publish --dry-run
 
 # Install every local Skill into the current Codex project
-gh skill install /root/workspace/coding-skills --from-local \
+gh skill install . --from-local \
   --agent codex --scope project --all
 
 # Install every local Skill into the current Claude Code project
-gh skill install /root/workspace/coding-skills --from-local \
+gh skill install . --from-local \
   --agent claude-code --scope project --all
 ```
 
@@ -30,11 +30,11 @@ generic Skills CLI:
 
 ```bash
 # Install one Skill globally for Codex
-npx skills add tao-xiaoxin/coding-skills \
-  --skill git-status --global --agent codex --yes
+npx skills add tao-xiaoxin/self-skills \
+  --skill <skill-name> --global --agent codex --yes
 
 # Update one installed Skill or all global Skills
-npx skills update git-status --global
+npx skills update <skill-name> --global
 npx skills update --global
 ```
 
@@ -42,15 +42,14 @@ The update command operates on Skills previously installed by that CLI. It
 does not discover an arbitrary local directory unless it is first added as a
 package/source.
 
-Model selection remains a host-level Codex setting. This repository does not
-install a separate provider, model profile, or child-agent bridge.
+Model selection remains a host-level setting. This repository does not install
+a separate provider, model profile, or child-agent bridge.
 
 ## Codex
 
-Install through `gh skill install --agent codex`. The read-only `git-status`
-Skill can be selected whenever a user asks about repository state. The other
-Skills are deliberately explicit: the agent should not choose commit, push, or
-pull-request creation merely because it has finished editing files.
+Install through `gh skill install --agent codex`. Choose Skills from this
+personal collection explicitly; installing the repository does not imply that
+every Skill should run automatically.
 
 Codex approval and sandbox settings remain the authority for whether the host
 may execute a command. Keep this repository's `AGENTS.md` available in local
@@ -60,12 +59,11 @@ Skills.
 ## Claude Code
 
 Install through `gh skill install --agent claude-code`. The content is designed
-to work as a standard Skill, including direct user invocation such as asking to
-run the `git-commit` workflow.
+to work as a standard Skill, including direct user invocation of a named Skill.
 
 Claude Code permissions and hooks are the enforcement layer for destructive
-commands. When deploying these Skills in an organization, use host permissions
-or PreToolUse hooks to block force pushes, remote deletion, and history rewrite
+commands. When deploying write-capable Skills, use host permissions or
+PreToolUse hooks to block force pushes, remote deletion, and history rewrite
 commands independently of the Skill text.
 
 ## Manual Fallback

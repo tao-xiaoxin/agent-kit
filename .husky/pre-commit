@@ -1,0 +1,19 @@
+#!/usr/bin/env sh
+set -e
+
+git diff --cached --check
+
+blocked=$(
+  git diff --cached --name-only --diff-filter=ACMR |
+    grep -E '(^|/)(\.env($|\.)|\.npmrc$|\.pypirc$|\.netrc$|id_rsa$|id_ed25519$)|\.(pem|key)$|(^|/)(credential|credentials|secret|token)' |
+    grep -v -E '(^|/)\.env\.example$' || true
+)
+
+if [ -n "$blocked" ]; then
+  echo "Blocked sensitive files staged:" >&2
+  echo "$blocked" >&2
+  echo "Unstage them or request an explicit exception before committing." >&2
+  exit 1
+fi
+
+pnpm validate:skills

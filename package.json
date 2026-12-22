@@ -1,8 +1,8 @@
 {
-  "name": "coding-skills",
+  "name": "self-skills",
   "version": "0.1.0",
   "private": true,
-  "description": "Reusable, safety-first coding skills for Git workflows and software delivery.",
+  "description": "Personal collection of reusable Agent Skills.",
   "license": "Apache-2.0",
   "type": "module",
   "engines": {

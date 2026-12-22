@@ -4,7 +4,6 @@ import process from 'node:process';
 
 const root = process.cwd();
 const skillsRoot = path.join(root, 'skills');
-const writeSkills = new Set(['git-commit', 'git-push', 'git-pull-request']);
 
 function extractFrontmatter(source, filePath) {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
@@ -71,15 +70,6 @@ async function validateSkill(directory) {
     errors.push('references directory is required');
   }
 
-  if (writeSkills.has(directory)) {
-    if (!/explicit(?:ly)?/i.test(source)) {
-      errors.push('write Skill must require explicit user intent');
-    }
-    if (!/must not|never|do not/i.test(source)) {
-      errors.push('write Skill must document blocked operations');
-    }
-  }
-
   return errors.map((error) => `${directory}: ${error}`);
 }
 
@@ -102,8 +92,7 @@ async function main() {
   }
 
   if (directories.length === 0) {
-    console.error('skills/: no Skill directories found');
-    process.exitCode = 1;
+    console.log('No Skill directories found; nothing to validate.');
     return;
   }
 

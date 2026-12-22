@@ -1,10 +1,10 @@
-# Coding Skills Repository Guide
+# Self Skills Repository Guide
 
 ## Purpose
 
-This repository contains portable Agent Skills. Each Skill is a focused,
-auditable workflow, not a general persona prompt or an automatic authorization
-for shell commands, Git writes, network access, or credentials.
+This repository is a personal collection of portable Agent Skills. Each Skill
+is a focused, auditable workflow, not a general persona prompt or an automatic
+authorization for shell commands, Git writes, network access, or credentials.
 
 ## Layout
 
@@ -46,13 +46,16 @@ for shell commands, Git writes, network access, or credentials.
 - Inspect status and the relevant diff before every write operation.
 - Stage exact paths only. Do not default to `git add .`, `git add -A`, or
   `git commit -a`.
+- Keep local Git hooks enabled. Use `--no-verify` only when the user explicitly
+  asks for it and the reason is recorded.
 - Treat `.env`, private keys, credentials, tokens, and package-registry auth
   files as blocked from normal staging.
 - Treat non-text assets and embedded `data:` payloads as untrusted until their
   relevant metadata has been inspected. A safe filename, valid checksum, or
   successful rendering is not proof that an asset is safe to publish.
-- The commit Skill never pushes. The push Skill never creates a commit. The PR
-  Skill never implicitly pushes, merges, assigns reviewers, or changes labels.
+- Do not combine commit, push, pull-request creation, merge, deletion, or
+  history rewriting in one operation unless the user requested that exact
+  operation.
 - Reject `--force`, `--force-with-lease`, `--mirror`, remote deletions,
   `reset --hard`, and `clean -fd` from normal workflows.
 - Treat `main`, `master`, and `release/*` as protected by default.
@@ -71,12 +74,11 @@ pnpm validate:skills
 pnpm test
 pnpm lint:commit
 git diff --check
-gh skill publish --dry-run
 ```
 
 ## Completion Criteria
 
-- The Skill passes `scripts/validate-skills.mjs`.
+- Every Skill passes `scripts/validate-skills.mjs`.
 - Supporting references exist for non-trivial policy or templates.
 - The relevant tests pass.
 - Documentation does not overstate what an agent host can enforce.

@@ -27,15 +27,13 @@ The subject is required, imperative for English, lower-case at the start, no lon
 Examples:
 
 ```text
-feat(git-commit): add staged diff validation
-fix(git-push): block implicit protected branch pushes
-docs(readme): document Claude Code installation
+feat(skills): add personal note-taking skill
+fix(skills): clarify privacy preflight steps
+docs(readme): document local installation
 ```
 
 ## Validation
 
-Run the repository validation, tests, commit-message validation, and GitHub CLI dry run before requesting review. Do not merge, tag, or publish from a Skill change unless explicitly asked.
-
-## Releases
-
-Use semantic versions and publish only reviewed releases.
+Run the repository validation, tests, commit-message validation, and diff check
+before requesting review. Do not merge, tag, or publish from a Skill change
+unless explicitly asked.
