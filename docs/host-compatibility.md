@@ -7,9 +7,6 @@ copies it into each host's configured project or user scope.
 ## GitHub CLI Distribution
 
 ```bash
-# Validate the local checkout (requires at least one Skill)
-gh skill publish --dry-run
-
 # Install every local Skill into the current Codex project
 gh skill install . --from-local \
   --agent codex --scope project --all
@@ -61,10 +58,8 @@ Skills.
 Install through `gh skill install --agent claude-code`. The content is designed
 to work as a standard Skill, including direct user invocation of a named Skill.
 
-Claude Code permissions and hooks are the enforcement layer for destructive
-commands. When deploying write-capable Skills, use host permissions or
-PreToolUse hooks to block force pushes, remote deletion, and history rewrite
-commands independently of the Skill text.
+Claude Code permissions remain the enforcement layer for commands. This
+repository does not ship Git workflow Skills or project hooks.
 
 ## Manual Fallback
 

@@ -53,7 +53,7 @@ npx skills update --global
 
 `npx skills update <skill> --global` 只更新已经通过该 CLI 安装并记录来源的 Skill；`update --global` 更新所有全局 Skill。
 
-更多宿主差异和本地安装方式见[宿主兼容性说明](docs/host-compatibility.md)。
+更多宿主差异和本地安装方式见[宿主兼容性说明](docs/host-compatibility.md)。新仓库需要使用 Git 时，用[这段极简提示词](docs/git-init.md)。
 
 ## 开发
 
@@ -84,7 +84,7 @@ git diff --check
 skills/<skill-name>/SKILL.md      可安装的 Skill 入口文件
 skills/<skill-name>/references/   详细流程、标准和模板
 .husky/                           本地 Git hooks
-docs/                             宿主兼容性与安全说明
+docs/                             宿主兼容性与新仓库 Git 提示词
 scripts/                          仓库校验脚本
 .github/workflows/                CI 校验工作流
 ```

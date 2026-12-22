@@ -96,7 +96,7 @@ refresh them with `pnpm prepare` after installing dependencies.
 skills/<skill-name>/SKILL.md      Portable, installable Skill entry point
 skills/<skill-name>/references/   Detailed procedures and templates
 .husky/                           Local Git hooks
-docs/                             Host compatibility and security notes
+docs/                             Host compatibility and Git init prompt
 scripts/                          Repository validation helpers
 .github/workflows/                CI validation workflow
 ```
