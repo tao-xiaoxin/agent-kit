@@ -11,7 +11,7 @@ The repository follows the `skills/<skill-name>/SKILL.md` layout.
 
 | Skill | What it does | Link |
 |---|---|---|
-| git-hooks-automation | Use before commit or push to catch lint, formatting, type checks, commit messages, secrets, and large files. Set up shared hooks with Husky and lint-staged, the pre-commit framework, or core.hooksPath. Not for designing CI, and not a replacement for tests or review. Triggers: git hooks, pre-commit, husky, lint-staged, commitlint, commit-msg, pre-push | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
+| git-hooks-automation | Use this when you want Git to stop quality problems before you commit or push: style, formatting, type checks, a bad commit message, or a secret or huge file. It sets up shared hooks with Husky and lint-staged, the pre-commit framework, or core.hooksPath, and gives you a config you can run. It does not design the CI pipeline, and it does not replace real tests or code review. Triggers: git hooks, pre-commit, husky, lint-staged, commitlint, commit-msg, pre-push. | [findscripter/everything-skills](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
 
 To add a Skill:
 
