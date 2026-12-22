@@ -1,21 +1,16 @@
 # Self Skills
 
-个人收藏的 Agent Skills。每个 Skill 只做一件事，放在 `skills/<name>/SKILL.md`。
-
-## 目录
-
-- 目录名与 frontmatter `name` 必须相同。
-- 长说明放在该 Skill 的 `references/`。
-- 跨宿主的用法写在 `SKILL.md`。只对某一个宿主成立的说明放在 `docs/`。
-- 技能文件仍放在 `skills/<name>/`，不按分类再建子目录。
+个人收藏的 Agent Skills 目录。收藏只在 README 里加一行链接，指向别人的仓库，不把对方的 `SKILL.md` 复制进本仓库。
 
 ## 收藏分类
 
-中文 README 和英文 README 用二级标题分类。每个标题下面一张表，列是技能名称、一句话用途、链接。用途要写出核心卖点。
+中文 README 和英文 README 用二级标题分类。每个标题下面一张表，列是技能名称、一句话用途、原仓库链接。用途要写出核心卖点。
 
 新增技能时归入已有标题。没有合适标题才新开一个，不要一项一个标题。同一标题下按技能名称排序。中英文标题和表格保持对应。
 
 ## 编写
+
+只有用户明确要求在本仓库撰写原创 Skill 时，才在 `skills/<name>/SKILL.md` 写正文。收藏别人的技能时不要走这一节。
 
 1. frontmatter 写清 `name`、`description`、`license`、`compatibility`。
 2. 写明何时使用、何时不要使用。

@@ -11,7 +11,7 @@ The repository follows the `skills/<skill-name>/SKILL.md` layout.
 
 | Skill | What it does | Link |
 |---|---|---|
-| git-hooks-automation | Stops format, commit message, secret, and large-file problems in seconds, before CI | [SKILL.md](skills/git-hooks-automation/SKILL.md) |
+| git-hooks-automation | Stops format, commit message, secret, and large-file problems in seconds, before CI | [Source](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
 
 To add a Skill:
 

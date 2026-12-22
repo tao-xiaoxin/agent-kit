@@ -10,7 +10,7 @@
 
 | 技能 | 用途 | 链接 |
 |---|---|---|
-| git-hooks-automation | 提交前几秒拦住格式、提交说明、密钥和大文件，不用等 CI | [SKILL.md](skills/git-hooks-automation/SKILL.md) |
+| git-hooks-automation | 提交前几秒拦住格式、提交说明、密钥和大文件，不用等 CI | [原仓库](https://github.com/findscripter/everything-skills/blob/main/02-engineering/git-hooks-automation/SKILL.md) |
 
 添加一个 Skill：
 

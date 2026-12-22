@@ -1,12 +1,5 @@
 # Skills
 
-个人收藏的 Skills 放在 `skills/<skill-name>/` 下，入口文件为 `SKILL.md`。
-目录名必须与 frontmatter `name` 一致，详细流程、模板或恢复说明放在同目录的
-`references/` 下。
+别人的技能只记在仓库根目录 README 的分类表里，链接指向原仓库。不要把上游 `SKILL.md` 复制到这里。
 
-添加后运行：
-
-```bash
-pnpm validate:skills
-pnpm test
-```
+只有用户明确要求撰写原创 Skill 时，才在 `skills/<skill-name>/SKILL.md` 写正文。
